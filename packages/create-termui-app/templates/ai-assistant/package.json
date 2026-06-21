@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun --watch src/index.tsx",
-    "build": "tsup src/index.tsx --format esm",
-    "start": "bun dist/index.js"
+    "dev": "node init && bun --watch src/index.tsx",
+    "build": "node init && tsup src/index.tsx --format esm",
+    "start": "node init && bun dist/index.js"
   },
   "dependencies": {
     "@termuijs/core": "latest",

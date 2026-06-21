@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "bun run src/index.tsx",
-    "build": "echo 'No build step for examples'",
+    "dev": "node init && bun run src/index.tsx",
+    "build": "node init && echo 'No build step for examples'",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

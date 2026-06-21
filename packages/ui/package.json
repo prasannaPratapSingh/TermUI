@@ -25,8 +25,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch"
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch"
   },
   "dependencies": {
     "@standard-schema/spec": "^1.1.0",
@@ -39,7 +39,7 @@
     "@termuijs/testing": "workspace:*",
     "tsup": "^8.0.0",
     "typescript": "^5.4.0",
-     "zod": "^4.4.3"
+    "zod": "^4.4.3"
   },
   "keywords": [
     "terminal",

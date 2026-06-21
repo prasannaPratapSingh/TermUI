@@ -4,17 +4,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-  "start": "bun src/index.tsx",
-  "dev": "bun --watch src/index.tsx",
-  "build": "echo 'no build needed'",
-  "typecheck": "tsc --noEmit"
-},
+    "start": "node init && bun src/index.tsx",
+    "dev": "node init && bun --watch src/index.tsx",
+    "build": "node init && echo 'no build needed'",
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {
     "@termuijs/core": "workspace:*",
     "@termuijs/widgets": "workspace:*",
     "@termuijs/ui": "workspace:*"
   },
   "devDependencies": {
-  "typescript": "^5.9.3"
-}
+    "typescript": "^5.9.3"
+  }
 }
