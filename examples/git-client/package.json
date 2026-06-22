@@ -5,9 +5,9 @@
   "description": "Git client example app",
   "type": "module",
   "scripts": {
-    "start": "bun src/index.tsx",
-    "dev": "bun --watch src/index.tsx",
-    "build": "echo 'no build needed'"
+    "start": "node init && bun src/index.tsx",
+    "dev": "node init && bun --watch src/index.tsx",
+    "build": "node init && echo 'no build needed'"
   },
   "dependencies": {
     "@termuijs/core": "workspace:*",

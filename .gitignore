@@ -65,7 +65,6 @@ $RECYCLE.BIN/
 
 # --- IDEs & Code Editors ---
 # VS Code
-.vscode/
 !.vscode/extensions.json
 !.vscode/settings.json
 !.vscode/launch.json
@@ -109,8 +108,6 @@ docs/superpowers/
 *.tsbuildinfo
 
 # Environment
-.env
-.env.*
 
 # Logs
 *.log
@@ -134,3 +131,4 @@ docs/superpowers/
 bun-completions/
 *_logs/
 .stylelintcache
+config.bat

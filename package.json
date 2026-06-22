@@ -9,7 +9,7 @@
     "website"
   ],
   "scripts": {
-    "build": "turbo run build",
+    "build": "node init && turbo run build",
     "test": "bun vitest run",
     "test:watch": "bun vitest",
     "coverage": "bun vitest run --coverage --coverage.reportOnFailure",
@@ -42,7 +42,7 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^15.0.0",
-    "dotenv": "^16.0.0"
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.2"
   }
 }
-

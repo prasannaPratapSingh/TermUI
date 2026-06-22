@@ -28,8 +28,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch"
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch"
   },
   "dependencies": {
     "@termuijs/core": "workspace:*",
